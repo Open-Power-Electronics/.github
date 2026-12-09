@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-<p align="center"><strong>Electrical Engineering Studio</strong></p>
+<p align="center"><strong>AI-Native Workbench for Power Electronics Engineer</strong></p>
 
 <p align="center">
   <a href="https://open-power-electronics.github.io/">Website</a> ·
