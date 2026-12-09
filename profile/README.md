@@ -1,27 +1,32 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Open-Power-Electronics/OpenPE/main/public/brand/openpe-lockup-dark.png">
+    <img src="https://raw.githubusercontent.com/Open-Power-Electronics/OpenPE/main/public/brand/openpe-lockup.png" alt="OpenPE" width="350">
+  </picture>
+</h1>
+
+<p align="center"><strong>Electrical Engineering Studio</strong></p>
+
 <p align="center">
-  <img src="https://open-power-electronics.github.io/brand/openpe-mark.svg" width="72" height="72" alt="OpenPE">
+  <a href="https://open-power-electronics.github.io/">Website</a> ·
+  <a href="https://github.com/Open-Power-Electronics/OpenPE">Source code</a> ·
+  <a href="https://github.com/Open-Power-Electronics/OpenPE/releases">Download</a> ·
+  <a href="https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/README.md">Documentation</a> ·
+  <a href="https://github.com/Open-Power-Electronics/OpenPE/blob/main/CONTRIBUTING.md">Contributing</a>
 </p>
 
-<h1 align="center">OpenPE</h1>
+OpenPE is an open-source desktop workbench for power-electronics design. Schematic, Layout, Assembly and Source share one local KiCad 10 project and one undo history beside an optional Agent conversation. [Supported project formats](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/FORMAT.md)
 
-<p align="center">
-  <strong>AI-Native Power Electronics Engineer Workbench</strong><br>
-  <a href="https://open-power-electronics.github.io/">Website</a>
-</p>
+![OpenPE with the EMC Flyback PCB layout open and transformer T1 selected](https://raw.githubusercontent.com/Open-Power-Electronics/OpenPE/main/assets/readme/workspace.webp)
 
-OpenPE is an open-source desktop studio where your AI agent works on the same schematic, PCB layout, 3D model and simulation as you. Your designs stay on your machine as native KiCad files.
+## What you can do
 
-![OpenPE desktop with the EMC Flyback layout open and transformer T1 selected](https://open-power-electronics.github.io/media/workspace.webp)
+- **Design circuits and boards.** Edit hierarchical schematics, synchronize packages and nets into Layout, and place and route the PCB manually. [Schematic hierarchy](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/FORMAT.md#schematic-hierarchy)
+- **Draw components and assemblies.** Create custom symbols, footprints and STEP models. Inspect the populated board in 3D and model and export an enclosure as STEP. [Layout and Assembly](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/LAYOUT.md)
+- **Check and export designs.** Run read-only ERC, DRC and Assembly Rule Check (ARC). Export supported Gerber X2, Excellon and board-outline DXF files. [Design rules](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/DESIGN-RULES.md) · [Manufacturing export](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/FORMAT.md#manufacturing-export)
+- **Analyze the project.** Run ngspice transients, estimate steady-state PCB temperatures, extract layout parasitics, analyze DC voltage drop and review PCB geometry for EMC risks. [Analysis documentation](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/README.md)
+- **Connect an Agent.** Compatible installations of Codex, Claude Code, DeepSeek Harness and Pi use scoped tools on the open project. Manual editing and supported simulation work without an Agent. [Agent tools](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/API.md#agent-tools)
 
-## What it does
+## Install
 
-- **One window for design and conversation.** Schematic, manual PCB layout, 3D Model CAD and native Source text sit beside your agent conversation.
-- **Bring your own agent.** Codex, Claude Code and Cursor work through scoped tools. DeepSeek Harness and Pi propose changes that you review and apply.
-- **Same commands for you and your agent.** Agent edits are ordinary transactions in one whole-project undo history.
-- **Built-in plugins.** Layout Thermal (PCB temperature with Gmsh and Elmer), SPICE Simulation (ngspice 47 transient), EMC Analysis (layout geometry review), Layout Parasitics and PE Layout Skill. Your own JavaScript plugins run in a QuickJS sandbox with no native or network access.
-- **No OpenPE cloud.** Projects stay on your disk as native `.kicad_pro`, `.kicad_sch` and `.kicad_pcb` files. Prompts go only to the AI provider you choose.
-
-
-## Platforms
-
-Windows x64 · macOS arm64 · Linux x64 (glibc 2.41+)
+OpenPE is available for Windows x64, macOS arm64 and Linux x64 (glibc 2.41 or newer). Find installers and the changes in each beta on [GitHub Releases](https://github.com/Open-Power-Electronics/OpenPE/releases). See the [installation guide](https://github.com/Open-Power-Electronics/OpenPE/blob/main/docs/DEVELOPMENT.md#install-the-app) for system requirements and first launch.
