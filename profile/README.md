@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Open-Power-Electronics/OpenPE/main/public/brand/openpe-lockup-dark.png">
-    <img src="https://raw.githubusercontent.com/Open-Power-Electronics/OpenPE/main/public/brand/openpe-lockup.png" alt="OpenPE" width="350">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Open-Power-Electronics/.github/main/profile/brand/openpe-lockup-dark.png">
+    <img src="https://raw.githubusercontent.com/Open-Power-Electronics/.github/main/profile/brand/openpe-lockup.png" alt="OpenPE" width="350">
   </picture>
 </h1>
 
